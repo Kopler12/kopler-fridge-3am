@@ -9,6 +9,8 @@ and is copied byte for byte.
 import os
 import shutil
 
+# Pintu kulkas kebuka sedikit, cahayanya tumpah ke lantai dapur yang sepi.
+
 
 def main() -> None:
     here = os.path.dirname(os.path.abspath(__file__))

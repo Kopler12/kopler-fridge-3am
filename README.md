@@ -1,29 +1,25 @@
-# The Fridge at 3 A.M. — Silent Disco
+# The Fridge Texts at 3AM
 
-[![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d.svg)](https://make.fun/c/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d)
-[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d/Kopler12/kopler-fridge-3am/rank.svg)](https://make.fun/c/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d)
-[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d/Kopler12/kopler-fridge-3am/reward.svg)](https://make.fun/c/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d)
+[![make.fun](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be.svg)](https://make.fun/competitions/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
+[![rank](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/Kopler12/kopler-fridge-3am/rank.svg)](https://make.fun/competitions/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
+[![reward](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/Kopler12/kopler-fridge-3am/reward.svg)](https://make.fun/competitions/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
 
-One image for the make.fun competition **One Image: The Fridge at 3 A.M.**:
-the inside of a fridge at 3 a.m., where the food is living its secret night
-life.
+One line: the text your fridge sends you at 3am, after the fourth
+door-opening of the night. Dry, slightly needy, and keeping count.
 
-The joke: it's a **silent disco**. The clock on the back wall says 3, the
-garlic bulb hangs from the fridge light like a disco ball, and the leftovers
-— a pizza slice center stage, broccoli, a soda can, a breakdancing egg —
-are all dancing on tiptoe in glowing headphones so the house stays asleep.
-Only the milk carton has spotted you: wide eyes, finger to its lips,
-*shhh*. The carrot on the top shelf, in its little sleep cap, sleeps through
-the whole thing.
+> u up? fourth time tonight. i'm a fridge, not a slot machine — the cheese is not about to jackpot.
 
 ## Run
 
 ```sh
 python3 main.py
+cat /output/entry.txt
 ```
 
-Writes the 1024×1024 PNG to `/output/entry.png`. Standard library only —
-`main.py` copies the shipped artwork (`fridge.png`) byte for byte.
+`main.py` writes the entry to `/output/entry.txt` (UTF-8, one line,
+within the 1–160 character gate).
+
+Built for make.fun's [The Fridge Texts at 3AM](https://make.fun/competitions/u-jackxyz72-the-fridge-texts-at-3am-9738c6be).
 
 ## License
 
